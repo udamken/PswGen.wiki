@@ -9,3 +9,10 @@ How to set a JVM option with Launch4j? Create a file named PswGen.l4j.ini in you
 `# Launch4j runtime config`
 `-Duser.language=en`
 
+### Disable splash screen
+
+As of PswGen 1.5.6 a splash screen is shown on startup unless disabled by this command line option:
+
+`--l4j-no-splash`
+
+See [Launch4J runtime options](http://launch4j.sourceforge.net/docs.html#Runtime_options) for more information.
