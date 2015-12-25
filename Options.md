@@ -16,3 +16,9 @@ As of PswGen 1.5.6 a splash screen is shown on startup unless disabled by this c
 `--l4j-no-splash`
 
 See [Launch4J runtime options](http://launch4j.sourceforge.net/docs.html#Runtime_options) for more information.
+
+### Services file
+
+PswGen stores you login information in a file called `services.xml` in the installation directory, unless overridden by this command line option:
+
+`-services <filepath>`
