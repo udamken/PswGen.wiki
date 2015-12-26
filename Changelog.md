@@ -1,4 +1,4 @@
-### 1.7.5 (not released yet)
+### 1.7.5
 
 * Moved to GitHub
 
