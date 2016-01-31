@@ -4,4 +4,4 @@ Download PswGen from [product subdirectory in the code repository](https://githu
 
 Please read the [basic steps](https://github.com/udamken/PswGen/wiki/Basic-Steps) in using PswGen.
 
-PswGen has been published unter [GNU General Public License V3](https://www.gnu.org/licenses/gpl-3.0.en.html).
+PswGen has been published under [Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0).
