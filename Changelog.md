@@ -1,5 +1,6 @@
 ### 1.7.6
 
+* Splash Screen removed
 * Licensed under Apache License Version 2.0 instead of GPL 3.0
 * Unified about dialog for PswGen and PswGenDroid
 * Packages renamed from net.sf.pswgen to de.dknapps.pswgen
