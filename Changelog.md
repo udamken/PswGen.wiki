@@ -2,7 +2,7 @@
 
 * Licensed under Apache License Version 2.0 instead of GPL 3.0
 * Unified about dialog for PswGen and PswGenDroid
-* Packages rename from net.sf.pswgen to de.dknapps.pswgen
+* Packages renamed from net.sf.pswgen to de.dknapps.pswgen
 
 ### 1.7.5
 
