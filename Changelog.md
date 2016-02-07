@@ -1,3 +1,8 @@
+### 1.7.7
+
+* Icon modernized
+* About dialog updated
+
 ### 1.7.6
 
 * Splash Screen removed (Windows only)
