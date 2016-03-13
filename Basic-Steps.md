@@ -4,7 +4,7 @@ These are the basic steps in using PswGen, it looks a bit different in newer ver
 
 Enter passphrase twice if using PswGen the first time and once the following times:
 
-![Enter passphrase](https://github.com/udamken/PswGen/blob/master/doc/PswGen%2001%20Enter%20passphrase%20twice.png)
+![Enter passphrase](https://github.com/udamken/PswGen/blob/master/PswGenDesktop/doc/PswGen%2001%20Enter%20passphrase%20twice.png)
 
 ***
 
