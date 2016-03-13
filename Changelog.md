@@ -1,7 +1,7 @@
 ### 1.7.8
 
 * About dialog corrected.
-* Content verification by hash code.
+* Content verification by hash code, save services file once with PswGenDesktop to get this.
 * PswGen renamed to PswGenDesktop.
 * PswGenDesktop and PswGenDroid are now both based on PswGenCore library.
 
