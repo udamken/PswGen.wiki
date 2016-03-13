@@ -1,3 +1,9 @@
+### 1.7.8
+
+* PswGenDesktop
+** Icon modernized
+** About dialog corrected
+
 ### 1.7.7
 
 * Icon modernized
