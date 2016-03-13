@@ -34,7 +34,7 @@ Open website in browser and copy login information to clipboard:
 
 Copy generated password to clipboard:
 
-![Copy generated password to clipboard](https://github.com/udamken/PswGen/blob/master/doc/PswGen%2006%20Copy%20generated%20password%20to%20clipboard.png)
+![Copy generated password to clipboard](https://github.com/udamken/PswGen/blob/master/PswGenDesktop/doc/PswGen%2006%20Copy%20generated%20password%20to%20clipboard.png)
 
 ***
 
